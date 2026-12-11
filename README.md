@@ -16,6 +16,22 @@
 - 🌐 Building responsive, full-stack web applications with **React.js, Node.js, Firebase, and Python**.
 - ♟️ **Off the clock:** Chess enthusiast, origami folder, and geopolitics follower.
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=saipradeep-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=saipradeep-code&mode=dark&v=2026-11-11" width="100%" alt="Sai Pradeep Yallanki's repositories as a metro map, one line per language" />
+</picture>
+
+<p align="center">
+  <sub>Every line is a language I write; every stop is one of my projects.</sub>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=saipradeep-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=saipradeep-code&mode=dark&v=2026-11-11" width="100%" alt="About Sai Pradeep Yallanki: Engineering student | Learning to build cool things · Passionate about coding &amp; technology" />
+</picture>
+
 ---
 
 ## 📊 GitHub Stats & Activity
